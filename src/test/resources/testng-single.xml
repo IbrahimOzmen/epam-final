@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="SauceDemo BDD Test Suite - Single Browser">
+
+    <test name="Single Browser Tests">
+        <classes>
+            <class name="com.saucedemo.runners.TestRunner"/>
+        </classes>
+    </test>
+
+</suite>
